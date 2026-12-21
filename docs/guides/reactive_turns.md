@@ -203,7 +203,7 @@ damage. When full, you can trigger the Limit Break instead of a normal action.
 
 - **Katyusha: Iron Curtain:** Activates a protective counter-shield. While
   active, incoming damage is blocked and she counter-attacks up to 2 unique
-  drones that fire on her (3 with the Extended Curtain skill). Hits beyond
+  drones that fire on her (more with the Curtain Capacity upgrade). Hits beyond
   the cap deal damage normally.
 
   ![Iron Curtain: cell-border outline marks active state, incoming arrows show blocked shots, counter-attack labels show return damage](guide_assets/scene_iron_curtain.png)

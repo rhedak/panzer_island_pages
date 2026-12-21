@@ -11,6 +11,10 @@ sister = "../tank_tactics_2d"
 src = "docs/player_guide/reactive_turns.md"
 dst = "docs/guides/reactive_turns.md"
 
+[[files]]
+src = "docs/player_guide/outpost.md"
+dst = "docs/guides/outpost.md"
+
 # Guide asset images (whole directory)
 [[dirs]]
 src = "docs/player_guide/guide_assets"
